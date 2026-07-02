@@ -53,3 +53,9 @@ MIT. See [LICENSE](./LICENSE). Free to use, modify, and redistribute.
 Gary Orendi - fintech strategic advisor, [waiti.tech](https://waiti.tech). These skills are extracted from advisory work with SaaS and fintech clients.
 
 For engagement on documentation audits, product work, or fintech expansion strategy, contact via waiti.tech. The skills here are the framework; hiring me gets adaptation, prioritisation, org alignment, and rollout.
+
+## Mirror policy
+
+This is a manual mirror of a privately maintained baseline. Content is reviewed and de-personalized before every publish - there is no auto-sync, so the last-updated date below is intentional, not neglect.
+
+Last synced: 2026-07-02

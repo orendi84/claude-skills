@@ -66,9 +66,9 @@ This skill is NOT for:
 - Reviewing the live UX of a deployed docs site (visuals, navigation, search) - use a browser-based DX review tool
 - New marketing copy for a landing or pricing page - use a copywriting workflow
 
-## Origin
+## Benchmarks
 
-Packaged from the Data Pipes documentation rewrite playbook (2026). Benchmarks referenced: Adyen, Stripe, Fivetran, Linear, Snowflake, Runn, dbt Cloud, Databricks, Atlan, Airbyte.
+Patterns referenced from the public documentation of Adyen, Stripe, Fivetran, Linear, Snowflake, Runn, dbt Cloud, Databricks, Atlan, Airbyte.
 
 ## License
 

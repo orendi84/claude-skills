@@ -42,8 +42,7 @@ For granular per-page checks, use the checklist in `references/style-contract-te
 
 - Single PRD, RFC, decision doc, technical spec: `doc-coauthoring`
 - Live UX audit of a deployed docs site (design, navigation, search, feedback widgets): `devex-review`
-- New marketing copy for landing / pricing / homepage: `copywriting`
-- Editing existing marketing copy: `copy-editing`
+- New or edited marketing copy: hand off to a `copywriting`/`copy-editing` skill only if one is installed on this machine; otherwise handle the copy work directly
 
 ## References
 

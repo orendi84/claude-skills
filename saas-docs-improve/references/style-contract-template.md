@@ -8,7 +8,7 @@ The goal: a reader can pick any page in any order and feel like they are reading
 
 Before using this template as-is, fill in these slots with the real product values:
 
-- `{{ProductName}}` - exact capitalisation of the product name as it appears in UI and marketing (e.g. Data Pipes, Stripe, Adyen, Runn)
+- `{{ProductName}}` - exact capitalisation of the product name as it appears in UI and marketing (e.g. Acme Pipelines, Stripe, Adyen, Runn)
 - Terminology table - extract concept nouns, UI labels, personas from the product
 - Replication / operating modes - if the product has named modes, list them exactly as the UI shows
 - Destinations and sources - if the product connects to external systems, list canonical names

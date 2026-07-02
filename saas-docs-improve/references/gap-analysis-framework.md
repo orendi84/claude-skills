@@ -1,6 +1,6 @@
 # Gap Analysis Framework
 
-How to produce `_GAPS.md` for a SaaS product's documentation. Modelled on the Data Pipes gap analysis.
+How to produce `_GAPS.md` for a SaaS product's documentation. Modelled on the Acme Pipelines gap analysis.
 
 ## Purpose
 
